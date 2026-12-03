@@ -4,7 +4,7 @@ A React 18 + TypeScript/Vite client for the AI Trip Planner backend. It presents
 
 ## Demo / status
 
-A public frontend URL is **pending verification**; the README intentionally does not claim a live demo. The backend repository is [ai-trip-planner-backend](https://github.com/Yashsh101/ai-trip-planner-backend).
+A public frontend URL is **pending verification**; the README intentionally does not claim a live demo. The backend repository is [ai-trip-planner-backend](https://github.com/yashh-stack/ai-trip-planner-backend).
 
 ## Architecture
 
@@ -25,7 +25,7 @@ The SSE contract is implemented in `src/hooks/useSSEItinerary.ts` with `fetch`, 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Yashsh101/ai-trip-planner-frontend.git
+git clone https://github.com/yashh-stack/ai-trip-planner-frontend.git
 cd ai-trip-planner-frontend
 npm ci
 ```
